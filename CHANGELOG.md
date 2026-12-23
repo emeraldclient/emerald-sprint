@@ -13,6 +13,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated to OneConfig 1.12.1
 - Raised the minimum Fabric Loader version to 0.19.5
 
+### Fixed
+
+- Dedicated servers now ignore the mod instead of failing to start because OneConfig is missing
+
 ## [1.3.8] - 2026-12-12
 
 ### Changed
